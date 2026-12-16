@@ -1,3 +1,7 @@
+# Somente o README da raiz faz parte da documentação pública
+*.[mM][dD]
+!/README.md
+
 # Dependências e resultados de testes
 node_modules/
 .npm/
