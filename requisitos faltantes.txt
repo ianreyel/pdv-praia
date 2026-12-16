@@ -1,0 +1,7 @@
+. apenas pratos devem ir para cozinha
+. previsa noticar no celular quando a comida ficar pronta
+. o caixa e o atendente tem que ter um painel com pedidos prontos
+. deve ter uma barra de pesquisa nos itens como pesquisar bebidas pesquisar pratos
+. precisa ter uma aba de clientes onde cadastra clientes com nomes para poder atender sem o cliente estar na mes, estando apenas no balcão, e salvando numero de telefone se necessario
+. precisa validar pagamentos mistos, como 10 reais em dinheiro e 6 em pix, e so liberar apos ter sido ago tudo
+. preciso que o admin tenha um aba para verificar quanto foi gasto no dia, podendo filtar em dia produto e cartão e etc

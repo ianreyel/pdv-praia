@@ -1,0 +1,6 @@
+# Estado local do CLI e variáveis geradas para os contêineres.
+/.branches/
+/.temp/
+/.env
+/.env.*
+!/.env.example

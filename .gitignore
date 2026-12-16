@@ -1,0 +1,38 @@
+# Dependências e resultados de testes
+node_modules/
+.npm/
+coverage/
+.nyc_output/
+*.log
+
+# Banco local do Node e cópias de segurança
+/data/
+*.dump
+*.backup
+*.bak
+*.sql.gz
+
+# Configurações locais e chaves privadas
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Estado local do Supabase CLI, inclusive em public/supabase/
+**/supabase/.branches/
+**/supabase/.temp/
+
+# Ferramentas de deploy, editores e sistema operacional
+.vercel/
+.netlify/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini

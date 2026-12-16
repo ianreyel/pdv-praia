@@ -1,0 +1,18 @@
+{
+  "name": "PDV Praia - Quiosque",
+  "short_name": "PDV Praia",
+  "description": "Sistema mobile de pedidos, cozinha e caixa para quiosque de praia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FCFBF0",
+  "theme_color": "#4A77B5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

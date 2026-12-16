@@ -1,0 +1,16 @@
+{
+  "name": "pdv-praia",
+  "version": "1.0.0",
+  "description": "Sistema mobile leve de pedidos, cozinha e caixa para quiosque de praia",
+  "main": "server.js",
+  "scripts": {
+  "start": "node server.js",
+  "test": "node --test tests"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.3.16"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
